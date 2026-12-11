@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -32,6 +32,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_last4?: string | null
           apy?: number | null
@@ -83,6 +84,7 @@ export type Database = {
           reason: string | null
           target_user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_email?: string | null
@@ -127,6 +129,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           amount_cents: number
@@ -180,6 +183,7 @@ export type Database = {
           nickname: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_last4?: string | null
           autopay?: boolean
@@ -216,6 +220,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           cardholder_name: string
@@ -268,6 +273,7 @@ export type Database = {
           status: Database["public"]["Enums"]["connection_status"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_type: string
           aggregator_item_id?: string | null
@@ -302,6 +308,7 @@ export type Database = {
           user_agent: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -335,6 +342,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           category?: string
@@ -382,6 +390,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           cash_cents?: number
@@ -430,6 +439,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           asset_class?: string
           cost_basis_cents?: number
@@ -479,6 +489,7 @@ export type Database = {
           symbol: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           amount_cents?: number
@@ -530,6 +541,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           amount_cents: number
@@ -582,6 +594,7 @@ export type Database = {
           started_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           device_id?: string | null
           ended_at?: string | null
@@ -620,6 +633,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           category: Database["public"]["Enums"]["notification_category"]
@@ -664,6 +678,7 @@ export type Database = {
           updated_at: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           address_line1?: string | null
           city?: string | null
@@ -723,6 +738,7 @@ export type Database = {
           updated_at: string
           vendor: string | null
         }
+        ComputedFields: never
         Insert: {
           display_name: string
           env_var_name?: string | null
@@ -758,6 +774,7 @@ export type Database = {
           type: Database["public"]["Enums"]["reward_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents: number
           created_at?: string
@@ -802,6 +819,7 @@ export type Database = {
           user_agent: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           detail?: string | null
@@ -837,6 +855,7 @@ export type Database = {
           user_id: string
           withdrawals_cents: number
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           closing_balance_cents?: number
@@ -885,6 +904,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -914,6 +934,7 @@ export type Database = {
           ticket_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -958,6 +979,7 @@ export type Database = {
           type: Database["public"]["Enums"]["txn_type"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           amount_cents: number
@@ -1019,6 +1041,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents: number
           created_at?: string
@@ -1075,6 +1098,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
